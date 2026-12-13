@@ -1,13 +1,18 @@
 {
   "applicationId": "com.example.anime",
-  "version": "1.0.3",
-  "versionCode": 15,
+  "version": "1.0.4",
+  "versionCode": 16,
   "minSdk": 26,
   "minAndroid": "8.0",
   "signerSha256": "3085148385dfb7450c51934534be15776515f1869ec4e7fa9e8a28629503b8ca",
-  "sizeBytes": 6124591,
-  "sha256": "8c595ef4525e06691029ca99c645e37f3eaa21d4d342f7d5f4f45f29ace6b9a9",
-  "downloadUrl": "https://github.com/RonaldArc503/Otaku-Verso/releases/download/v1.0.3-build.15/otaku-verso.apk",
-  "publishedAt": "2026-11-21",
-  "releaseNotes": "## ✨ ¡Nuevas mejoras disponibles!\n\n- **Descargas offline:** descarga episodios, temporadas o bloques completos para verlos sin conexión. ¡Elige tu idioma favorito!\n- **Nueva biblioteca de descargas:** administra tus animes y controla tus descargas fácilmente.\n- **Más control:** pausa, reanuda, reintenta o elimina descargas, y configura su conservación por 1 o 2 semanas.\n- **Continuar viendo mejorado:** disfruta de una organización más inteligente según tu actividad reciente.\n- **Mayor estabilidad:** mejoras en notificaciones, historial, perfil, progreso y sincronización de episodios.\n\n**¡Actualiza y disfruta de una experiencia de anime más cómoda y completa!** 🍿"
+  "sizeBytes": 7345158,
+  "sha256": "1d4e21c753ab5975cf4f3108b0a32c891bbdcb6e313198859c268029511e5e2f",
+  "vtSha256": "1d4e21c753ab5975cf4f3108b0a32c891bbdcb6e313198859c268029511e5e2f",
+  "vtAnalyzedAt": 1797144213,
+  "vtMalicious": 0,
+  "vtSuspicious": 0,
+  "vtEngines": 66,
+  "downloadUrl": "https://github.com/RonaldArc503/Otaku-Verso/releases/download/v1.0.4-build.16/otaku-verso.apk",
+  "publishedAt": "2026-12-13",
+  "releaseNotes": "## Novedades de Otaku Verso\n\n-   **Inicio renovado** con barra fija, emblema morado y accesos a Comunidad y Notificaciones.\n-   **Comunidad** con comentarios de episodios, avisos de spoilers y recomendaciones desde la ficha del anime.\n-   **Notificaciones mejoradas** para abrir el hilo original sin iniciar la reproducción.\n-   **Ficha y reproductor renovados**, con mejoras en los servidores y un modo de visualización que se conserva al cambiar de episodio.\n-   **Datos separados por cuenta** para anime y manga.\n-   **Nuevos avisos de actualización y valoración**, con estrellas y borrador.\n-   **Verificación de la APK** con huella SHA‑256 e informe de VirusTotal cuando esté disponible."
 }

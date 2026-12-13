@@ -1,0 +1,9 @@
+## Novedades de Otaku Verso
+
+-   **Inicio renovado** con barra fija, emblema morado y accesos a Comunidad y Notificaciones.
+-   **Comunidad** con comentarios de episodios, avisos de spoilers y recomendaciones desde la ficha del anime.
+-   **Notificaciones mejoradas** para abrir el hilo original sin iniciar la reproducción.
+-   **Ficha y reproductor renovados**, con mejoras en los servidores y un modo de visualización que se conserva al cambiar de episodio.
+-   **Datos separados por cuenta** para anime y manga.
+-   **Nuevos avisos de actualización y valoración**, con estrellas y borrador.
+-   **Verificación de la APK** con huella SHA‑256 e informe de VirusTotal cuando esté disponible.
